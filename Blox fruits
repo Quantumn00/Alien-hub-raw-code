@@ -3106,8 +3106,8 @@ end
 local library = {}
 
 _G.Color = Color3.fromRGB(0, 210, 60) 
-_G.imageLogo = "rbxassetid://12940626152"
-_G.Logo = "rbxassetid://12940626152"
+_G.imageLogo = "rbxassetid://125683927256397"
+_G.Logo = "rbxassetid://125683927256397"
 _G.NameHub = "Alien Hub" -- ชื่อ Hub
 _G.Title = "Alien Hub" -- คำอธิบาย
 -----------------------------------------------------------------
@@ -3144,7 +3144,7 @@ ImageButton.BorderSizePixel = 0
 ImageButton.Position = UDim2.new(0.120833337 - 0.10, 0, 0.0952890813 + 0.01, 0)
 ImageButton.Size = UDim2.new(0, 40, 0, 40)
 ImageButton.Draggable = true
-ImageButton.Image = "rbxassetid://100666805146072"
+ImageButton.Image = "rbxassetid://125683927256397"
 
 UICorner.CornerRadius = UDim.new(1, 0)
 UICorner.Parent = ImageButton
@@ -3200,7 +3200,7 @@ function CircleClick(Button, X, Y)
                                 Circle.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
                                 Circle.BackgroundTransparency = 1.000
                                 Circle.ZIndex = 10
-                                Circle.Image = "rbxassetid://266543268"
+                                Circle.Image = "rbxassetid://125683927256397"
                                 Circle.ImageColor3 = Color3.fromRGB(255, 255, 255)
                                 Circle.ImageTransparency = 0.7
                                 local NewX = X - Circle.AbsolutePosition.X
